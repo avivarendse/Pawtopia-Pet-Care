@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<!-- HTML document structure: DOCTYPE, html, head, body -->
+<html lang="en">
+
+<head>
+  <!-- Meta tags -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about Pawtopia — a premium daycare for puppies and kittens built on genuine care and specialist training.">
+  <meta name="author" content="Pawtopia Team">
+
+  <title>About Us — Pawtopia</title>
+
+  <!-- Google Fonts (Nunito for headings, Poppins for body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/about.css">
+</head>
+
+<body>
+
+  <!-- =========================================================
+       NAVIGATION
+       Semantic element: <header> and <nav>
+       Contains: links, list, button, image (SVG logo)
+  ========================================================== -->
+  <nav class="navbar">
+  <a href="index.html" class="nav-logo">
+    <span class="paw-icon">🐾</span>
+    <span class="logo-text">Pawtopia</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="about.html" class="active">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="contact.html" class="nav-cta">Book Now</a>
+  </nav>
+ <!-- Right side: mobile hamburger -->
+  <div class="nav-right">
+        
+
+        <!-- Button: Mobile hamburger (JS — mobile nav) -->
+        <button class="nav-toggle" id="navToggle"
+                aria-label="Toggle navigation menu"
+                aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+
+  <!-- =========================================================
+       MAIN CONTENT  — semantic <main> element
+  ========================================================== -->
+  <main>
+
+    <!-- -------------------------------------------------------
+         HERO SECTION
+         Headings: h1
+         Image: hero pet photo
+    ------------------------------------------------------- -->
+    <section class="hero" id="about-hero">
+
+      <div class="wrap">
+
+        <!-- Heading h1 -->
+        <h1>We started Pawtopia because
+          <span class="accent">pets deserve better.</span>
+        </h1>
+
+        <!-- Paragraph -->
+        <p>A premium daycare built on one simple belief &mdash; that puppies and
+           kittens deserve the same care, attention, and love whether their
+           owners are home or not.</p>
+
+
+
+      </div>
+
+    </section><!-- end .hero -->
+
+
+    <!-- -------------------------------------------------------
+         OUR STORY SECTION
+         Headings: h2
+         Semantic element: <section> with aria-labelledby
+    ------------------------------------------------------- -->
+    <section class="story" id="our-story" aria-labelledby="story-heading">
+
+      <div class="wrap grid">
+
+        <!-- Left column: story text -->
+        <div>
+          <p class="eyebrow">Our story</p>
+
+          <!-- Heading h2 -->
+          <h2 id="story-heading">How Pawtopia came to be</h2>
+
+          <!-- Paragraphs -->
+          <p style="margin-top: 16px;">
+            It started with a problem we kept hearing from pet owners around us.
+            They loved their animals deeply but struggled to find a daycare that
+            actually treated them as individuals &mdash; not just as numbers to fill
+            a kennel. Most facilities were overcrowded, understaffed, and built
+            around convenience for the business, not the pet.
+          </p>
+
+          <p class="pull">So we built something different.</p>
+
+          <p>
+            Pawtopia was founded with a clear focus &mdash; young pets, done properly.
+            We specialise exclusively in puppies and kittens because we believe the
+            early months of a pet's life are too important to leave to chance. The
+            socialisation, handling, and experiences a young animal has during this
+            window shapes who they become for the rest of their lives.
+          </p>
+
+          <p class="closer" style="margin-top: 16px;">We take that seriously.</p>
+        </div>
+
+        <!-- Right column: quick-stat panel -->
+        <div class="story-panel">
+
+          <div class="stat">
+            <strong>0&ndash;12 mo</strong>
+            <span>The only age range we work with</span>
+          </div>
+
+          <div class="stat">
+            <strong>Small groups</strong>
+            <span>By design, not by accident</span>
+          </div>
+
+          <div class="stat">
+            <strong>Daily updates</strong>
+            <span>Photos &amp; report cards, every visit</span>
+          </div>
+
+        </div><!-- end .story-panel -->
+
+      </div><!-- end .wrap.grid -->
+
+    </section><!-- end .story -->
+
+
+    <!-- -------------------------------------------------------
+         MISSION BAND
+         Heading: h2
+    ------------------------------------------------------- -->
+    <section class="mission" id="our-mission" aria-labelledby="mission-heading">
+      <div class="wrap">
+
+        <p class="eyebrow">Our mission</p>
+
+        <!-- Heading h2 -->
+        <h2 id="mission-heading" class="sr-only">Our mission</h2>
+
+        <!-- Mission statement paragraph -->
+        <p>
+          To give every puppy and kitten in our care the safest, most stimulating,
+          and most loving environment possible &mdash; and to give every pet owner
+          the peace of mind that comes with knowing their animal is truly being
+          looked after.
+        </p>
+
+      </div>
+    </section><!-- end .mission -->
+
+
+    <!-- -------------------------------------------------------
+         OUR VALUES SECTION
+         Heading: h2, h3
+         List: unordered (via grid cards, semantic <ul> below)
+    ------------------------------------------------------- -->
+    <section class="values" id="our-values" aria-labelledby="values-heading">
+      <div class="wrap">
+
+        <div class="section-head center">
+          <p class="eyebrow">What we stand for</p>
+          <!-- Heading h2 -->
+          <h2 id="values-heading">Our values</h2>
+        </div>
+
+        <!-- Unordered list used for the values grid -->
+        <ul class="values-grid" style="list-style: none;">
+
+          <li class="value-card">
+            <div class="value-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="8"/>
+                <circle cx="12" cy="12" r="3"/>
+              </svg>
+            </div>
+            <!-- Heading h3 -->
+            <h3>Specialisation over generalisation</h3>
+            <p>We don't try to be everything to every pet. We focus on puppies
+               and kittens because that's where we can do our best work. Depth
+               beats breadth every time.</p>
+          </li>
+
+          <li class="value-card">
+            <div class="value-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round">
+                <path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7z"/>
+                <circle cx="12" cy="12" r="3"/>
+              </svg>
+            </div>
+            <h3>Transparency, always</h3>
+            <p>No hidden fees, no vague answers, no surprises. We tell you exactly
+               what's happening with your pet &mdash; from daily photo updates to
+               honest feedback about how they're settling in.</p>
+          </li>
+
+          <li class="value-card">
+            <div class="value-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="8" cy="9" r="3"/>
+                <circle cx="16" cy="9" r="3"/>
+                <path d="M3 20c0-3 2.5-5 5-5s5 2 5 5"/>
+                <path d="M11 20c0-3 2.5-5 5-5s5 2 5 5"/>
+              </svg>
+            </div>
+            <h3>Small numbers, big attention</h3>
+            <p>We keep our groups intentionally small. Every pet in our care gets
+               genuine individual attention, not just supervised chaos.</p>
+          </li>
+
+          <li class="value-card">
+            <div class="value-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2v6"/>
+                <path d="M12 22c4-1 6-4 6-8 0-3-2-5-6-7-4 2-6 4-6 7 0 4 2 7 6 8z"/>
+              </svg>
+            </div>
+            <h3>Development first</h3>
+            <p>Everything we do is designed around the developmental needs of young
+               animals. Play, rest, socialisation, enrichment &mdash; it's all
+               intentional, not accidental.</p>
+          </li>
+
+          <li class="value-card">
+            <div class="value-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 21s-7-4.5-9.5-9C.7 8.4 2.3 5 6 5c2 0 3.5 1.2 6 4
+                         2.5-2.8 4-4 6-4 3.7 0 5.3 3.4 3.5 7-2.5 4.5-9.5 9-9.5 9z"/>
+              </svg>
+            </div>
+            <h3>Respect for every animal</h3>
+            <p>Dogs and cats are different. Puppies and kittens are different. We
+               design our spaces, routines, and programmes around how each animal
+               actually behaves &mdash; not how it's convenient for us.</p>
+          </li>
+
+        </ul><!-- end .values-grid -->
+
+      </div>
+    </section><!-- end .values -->
+
+
+    <!-- -------------------------------------------------------
+         THE PAWTOPIA DIFFERENCE
+         Heading: h2, h3
+         Cards in a 2-column grid
+    ------------------------------------------------------- -->
+    <section class="difference" id="pawtopia-difference" aria-labelledby="diff-heading">
+      <div class="wrap">
+
+        <div class="section-head">
+          <p class="eyebrow">Why Pawtopia</p>
+          <!-- Heading h2 -->
+          <h2 id="diff-heading">The Pawtopia difference</h2>
+        </div>
+
+        <p class="intro">
+          There are plenty of pet boarding facilities out there. Here's why pet
+          owners keep choosing us.
+        </p>
+
+        <div class="difference-grid">
+
+          <article class="diff-card">
+            <div class="value-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+            </div>
+            <!-- Heading h3 -->
+            <h3>We only work with young pets</h3>
+            <p>Every caregiver at Pawtopia is trained specifically in puppy and kitten
+               behaviour. When you bring your pet to us, you're not getting a generalist
+               &mdash; you're getting a specialist.</p>
+          </article>
+
+          <article class="diff-card">
+            <div class="value-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+            </div>
+            <h3>Structured days, not just supervised ones</h3>
+            <p>Your pet's day at Pawtopia isn't just a long stretch of unsupervised
+               playtime. It's a structured routine of play, rest, enrichment, and social
+               interaction &mdash; designed to build confidence and good habits.</p>
+          </article>
+
+          <article class="diff-card">
+            <div class="value-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+            </div>
+            <h3>You stay in the loop</h3>
+            <p>Daily report cards and photo updates mean you always know how your pet's
+               day is going. We believe an informed pet owner is a happy pet owner.</p>
+          </article>
+
+          <article class="diff-card">
+            <div class="value-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+            </div>
+            <h3>We care about the long game</h3>
+            <p>A well-socialised puppy becomes a well-adjusted dog. A kitten handled
+               with care becomes a calm, confident cat. The work we do now pays off
+               for the rest of your pet's life &mdash; and we think that matters.</p>
+          </article>
+
+        </div><!-- end .difference-grid -->
+
+      </div>
+    </section><!-- end .difference -->
+
+
+    <!-- -------------------------------------------------------
+         FAQ ACCORDION  (JS Additional Feature 2)
+         Semantic element: <section>
+         List: <ul id="faq-list"> populated by JavaScript
+    ------------------------------------------------------- -->
+    <section class="faq-section" id="faq" aria-labelledby="faq-heading">
+      <div class="wrap">
+
+        <div class="section-head center">
+          <p class="eyebrow">Got questions?</p>
+          <!-- Heading h2 -->
+          <h2 id="faq-heading">Frequently asked questions</h2>
+        </div>
+
+        <!-- Unordered list — JS will inject <li> items from FAQ_DATA array -->
+        <ul id="faq-list" aria-label="Frequently asked questions"></ul>
+
+      </div>
+    </section><!-- end .faq-section -->
+
+
+    <!-- -------------------------------------------------------
+         VISIT REQUEST FORM
+         HTML concepts: Form, Labels, Inputs, Buttons, Lists
+         JS concepts: Form Validation, Event Handling, User Feedback
+    ------------------------------------------------------- -->
+    <section class="visit-form-section" id="arrange-visit" aria-labelledby="form-heading">
+      <div class="wrap">
+
+        <div class="section-head center">
+          <p class="eyebrow">Come say hello</p>
+          <!-- Heading h2 -->
+          <h2 id="form-heading">Arrange a visit</h2>
+        </div>
+
+        <!-- Form — action is empty because JS handles submission -->
+        <form id="visit-form" novalidate aria-label="Arrange a visit form">
+
+          <!-- Form row 1: Your name + email (Labels and Inputs) -->
+          <div class="form-row">
+
+            <div class="form-group">
+              <!-- Label — linked to input via for/id -->
+              <label for="visitor-name">Your name *</label>
+              <input
+                type="text"
+                id="visitor-name"
+                name="visitor-name"
+                placeholder="e.g. Sipho Dlamini"
+                autocomplete="name"
+              >
+              <!-- Inline error message (shown by JS) -->
+              <span class="field-error" id="visitor-name-error" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="visitor-email">Email address *</label>
+              <input
+                type="email"
+                id="visitor-email"
+                name="visitor-email"
+                placeholder="you@example.com"
+                autocomplete="email"
+              >
+              <span class="field-error" id="visitor-email-error" role="alert"></span>
+            </div>
+
+          </div><!-- end .form-row -->
+
+          <!-- Form row 2: Pet name + pet type -->
+          <div class="form-row">
+
+            <div class="form-group">
+              <label for="pet-name">Pet's name *</label>
+              <input
+                type="text"
+                id="pet-name"
+                name="pet-name"
+                placeholder="e.g. Biscuit"
+              >
+              <span class="field-error" id="pet-name-error" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <!-- Label + Select (dropdown input) -->
+              <label for="pet-type">Pet type *</label>
+              <select id="pet-type" name="pet-type">
+                <option value="">-- Select one --</option>
+                <option value="puppy">Puppy</option>
+                <option value="kitten">Kitten</option>
+                <option value="both">Both (puppy &amp; kitten)</option>
+              </select>
+              <span class="field-error" id="pet-type-error" role="alert"></span>
+            </div>
+
+          </div><!-- end .form-row -->
+
+          <!-- Message textarea -->
+          <div class="form-group">
+            <label for="visitor-message">Any questions or notes? (optional)</label>
+            <textarea
+              id="visitor-message"
+              name="visitor-message"
+              placeholder="Tell us a little about your pet or ask us anything..."
+            ></textarea>
+          </div>
+
+          <!-- Submit button -->
+          <div style="text-align: center; margin-top: 8px;">
+            <button
+              type="submit"
+              id="form-submit"
+              class="btn btn-primary"
+            >Request a Visit</button>
+          </div>
+
+          <!-- Success message (shown by JS after valid submission) -->
+          <div id="form-success" role="status" aria-live="polite"></div>
+
+        </form><!-- end #visit-form -->
+
+      </div>
+    </section><!-- end .visit-form-section -->
+
+
+    <!-- -------------------------------------------------------
+         TEAM SECTION
+         Heading: h2, h3
+         CSS Grid: 3 columns x 2 rows for 6 members
+    ------------------------------------------------------- -->
+    <section class="team" id="our-team" aria-labelledby="team-heading">
+      <div class="wrap">
+
+        <div class="section-head center">
+          <p class="eyebrow">Meet the team</p>
+          <!-- Heading h2 -->
+          <h2 id="team-heading">The people behind Pawtopia</h2>
+        </div>
+
+        <p style="text-align: center; max-width: 560px;
+                  margin: -32px auto 48px; color: rgba(61,43,31,0.7);">
+          Our team is small by design. Every person who works at Pawtopia
+          genuinely loves animals &mdash; and has the training to back it up.
+        </p>
+
+        <!-- CSS Grid — 3 x 2 for 6 team members -->
+        <div class="team-grid">
+
+          <!-- Team member 1 -->
+          <div class="team-card">
+            <div class="avatar" style="background: #FF8C00;">KM</div>
+            <h3>Khanya Mfunda</h3>
+            <span class="role">Founder &amp; Head of Operations</span>
+            <p class="bio">Khanya spent seven years working in animal welfare before
+               founding Pawtopia. He built the business around the gaps he kept seeing
+               in the industry &mdash; and hasn't looked back since.</p>
+          </div>
+
+          <!-- Team member 2 -->
+          <div class="team-card">
+            <div class="avatar" style="background: #FFB347;">AA</div>
+            <h3>Aviv Arendse</h3>
+            <span class="role">Lead Puppy Caregiver</span>
+            <p class="bio">Aviv holds a diploma in animal behaviour and has worked with
+               young dogs for over five years. If there's a nervous puppy on the
+               premises, Aviv is the first person we call.</p>
+          </div>
+
+          <!-- Team member 3 -->
+          <div class="team-card">
+            <div class="avatar" style="background: #3D2B1F;">AG</div>
+            <h3>Avela Gxothiwe</h3>
+            <span class="role">Feline Specialist</span>
+            <p class="bio">Avela has dedicated his career to understanding cats &mdash;
+               how they communicate, what stresses them out, and what makes them thrive.
+               Our kittens are in very good hands.</p>
+          </div>
+
+          <!-- Team member 4 -->
+          <div class="team-card">
+            <div class="avatar" style="background: #F26522;">SB</div>
+            <h3>Stephanie Bennet</h3>
+            <span class="role">Grooming &amp; Wellness</span>
+            <p class="bio">Stephanie is a certified pet groomer with a gentle touch and
+               a lot of patience. She believes grooming is as much about trust as it is
+               about technique.</p>
+          </div>
+
+          <!-- Team member 5 -->
+          <div class="team-card">
+            <div class="avatar" style="background: #FF8C00;">PF</div>
+            <h3>Phelisa Fani</h3>
+            <span class="role">Client Relations &amp; Bookings</span>
+            <p class="bio">Phelisa is usually the first person you'll speak to at
+               Pawtopia. She makes sure every booking, question, and visit gets the
+               same warm, unhurried attention as the pets themselves.</p>
+          </div>
+
+          <!-- Team member 6 -->
+          <div class="team-card">
+            <div class="avatar" style="background: #FFB347;">MM</div>
+            <h3>Michaela Maart</h3>
+            <span class="role">Enrichment &amp; Playtime Coordinator</span>
+            <p class="bio">Michaela designs the daily play and enrichment activities
+               that keep our pups and kittens engaged, confident, and worn out by
+               pickup time. No two days look the same.</p>
+          </div>
+
+        </div><!-- end .team-grid -->
+
+      </div>
+    </section><!-- end .team -->
+
+
+    <!-- -------------------------------------------------------
+         BOTTOM CTA BAND
+         Heading: h2
+         Button / Link
+    ------------------------------------------------------- -->
+    <section class="cta-band" id="contact-cta">
+      <div class="wrap">
+
+        <!-- Heading h2 -->
+        <h2>Come see what we&rsquo;re about in person.</h2>
+
+        <p>We&rsquo;d love to meet you and your pet. Get in touch to arrange a
+           visit or book your first stay.</p>
+
+        <!-- Link styled as a button -->
+        <a href="contact.html" class="btn btn-outline-light">Contact Us</a>
+
+      </div>
+    </section><!-- end .cta-band -->
+
+  </main><!-- end main -->
+
+
+  <!-- =========================================================
+       FOOTER
+       Semantic element: <footer>
+       Contains: links, list, paragraph
+  ========================================================== -->
+  <footer>
+    <div class="wrap">
+
+      <!-- Footer logo link -->
+      <a href="index.html" class="nav-logo" aria-label="Pawtopia home">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24"
+             aria-hidden="true">
+          <path d="M12 14c-2.8 0-5.5 1.8-6.6 4.4-.4 1 .3 2.1 1.4 2.1.5 0
+                   1-.2 1.4-.5 1-.8 2.3-1.3 3.8-1.3s2.8.5 3.8 1.3c.4.3.9.5
+                   1.4.5 1.1 0 1.8-1.1 1.4-2.1C17.5 15.8 14.8 14 12 14z"/>
+          <circle cx="5"    cy="9"   r="2.2"/>
+          <circle cx="9.5"  cy="5.5" r="2.2"/>
+          <circle cx="14.5" cy="5.5" r="2.2"/>
+          <circle cx="19"   cy="9"   r="2.2"/>
+        </svg>
+        Pawtopia
+      </a>
+
+      <!-- Footer navigation list -->
+      <ul class="foot-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <!-- Copyright paragraph -->
+      <p class="copyright">&copy; 2026 Pawtopia. All rights reserved.</p>
+
+    </div>
+  </footer>
+
+  <script src="js/about.js"></script>
+
+</body>
+</html>
